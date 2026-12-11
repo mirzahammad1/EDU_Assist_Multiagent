@@ -1,3 +1,5 @@
+![EDU Assist Multi-Agent RAG](assets/banner.png)
+
 # EDU Assist — Multi-Agent RAG System
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
